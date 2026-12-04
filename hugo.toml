@@ -1,32 +1,56 @@
-baseURL = 'https://royalvarez.dev/'
-languageCode = 'en-us'
-title = 'Roy Codes'
-theme = "ghostwriter"
-copyright = 'Roy Alvarez'
+baseurl = "https://royalvarez.dev/"
+languageCode = "en-us"
+theme = "terminal"
+copyright = "© 2026 Roy Alvarez"
+enableGitInfo = true 
+pagination.pagerSize = 5
+
+[markup.highlight]
+  noClasses = false
 
 [params]
-mainSections = ["post"]
-intro = true
-headline = "Welcome to my website"
-description = "A blog exploring all things programming"
+  # Matches your existing content/post/ directory
+  contentTypeName = "post"
+  showMenuItems = 2
+  showLanguageSelector = false
+  fullWidthTheme = false
+  centerTheme = false
+  autoCover = true
+  showLastUpdated = true
 
-github = "https://github.com/royalvarez"
-email = "hello@royalvarez.dev"
+  # Go reference date format for "Thursday, September 24, 2026"
+  dateFormat = "Monday, January 2, 2006"
 
-opengraph = true
-rss = true
+[languages]
+  [languages.en]
+    languageName = "English"
+    title = "Ry Codes"
 
-[menu]
-  [[menu.main]]
-    name = "About"
-    url = "/page/about/"
-    weight = 1
+    [languages.en.params]
+      subtitle = "A blog exploring all things programming"
+      owner = "Roy Alvarez"
+      keywords = ""
+      copyright = "Roy Alvarez"
+      menuMore = "Show more"
+      readMore = "Read more"
+      readOtherPosts = "Read other posts"
+      newerPosts = "Newer posts"
+      olderPosts = "Older posts"
+      missingContentMessage = "Page not found..."
+      missingBackButtonLabel = "Back to home page"
+      minuteReadingTime = "min read"
+      words = "words"
 
-  [[menu.main]]
-    name = "Contact"
-    url = "/page/contact/"
-    weight = 2
+      [languages.en.params.logo]
+        logoText = "Roy Codes"
+        logoHomeLink = "/"
 
-
-
-dateFormat = "Thursday, September 24, 2026"
+      [languages.en.menu]
+        [[languages.en.menu.main]]
+          identifier = "about"
+          name = "About"
+          url = "/page/about/"
+        [[languages.en.menu.main]]
+          identifier = "contact"
+          name = "Contact"
+          url = "/page/contact/"
