@@ -1,0 +1,18 @@
+{{ define "main" }}
+  {{ if .Content }}
+    <div class="index-content {{ if .Params.framed -}}framed{{- end -}}">
+      {{ .Content }}
+    </div>
+  {{ end }}
+  <div class="posts">
+    {{ range .Site.Sections }}
+      {{ if ne .Section "page" }}
+        <article class="post on-list">
+          <h2 class="post-title">
+            <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+          </h2>
+        </article>
+      {{ end }}
+    {{ end }}
+  </div>
+{{ end }}
