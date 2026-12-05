@@ -24,7 +24,7 @@ pagination.pagerSize = 5
 [languages]
   [languages.en]
     languageName = "English"
-    title = "Ry Codes"
+    title = "Roy Codes"
 
     [languages.en.params]
       subtitle = "A blog exploring all things programming"
