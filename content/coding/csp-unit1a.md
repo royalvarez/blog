@@ -34,4 +34,4 @@ A byte can contain information of a letter, number, a pixel belonging to an imag
 The fundamental idea is that ones and zeros is the language of a computer.  Each 1 and 0 is just a bit. As bits increase, the kinds of data possible to store and process also increase.
 And processing information happens in byte size sequences.
 
-[Go to next section]({{% relref "/post/csp-unit1b.md" %}})
+[Go to next section]({{% relref "/coding/csp-unit1b.md" %}})

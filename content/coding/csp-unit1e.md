@@ -38,5 +38,5 @@ The three steps to convert continuous data into a finite sequence are: sampling,
 ### Special Message
 Happpy Halloween y'all. Trick or read! I am going to celebrate this Halloween year in my bath robe, sitting  in front of my computer...
 
-[Go to previous section]({{% relref "/post/csp-unit1d.md" %}})
-[Go to next section]({{% relref "/post/csp-unit1f.md" %}})
+[Go to previous section]({{% relref "/coding/csp-unit1d.md" %}})
+[Go to next section]({{% relref "/coding/csp-unit1f.md" %}})

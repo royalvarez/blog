@@ -34,5 +34,5 @@ Sound files are no different. Higher quality sound, the longer the download and 
 Lossy compression algorithms can never reconstruct a file as it were before compression, but it can be as close and not noticable to the human eye.
 Because of its variable nature, there is always a tradeoff in choosing the perfect lossy compression algorithm to match the occasion.
 
-[Go to previous section]({{% relref "/post/csp-unit1f.md" %}})
-[Go to next section]({{% relref "/post/csp-unit1h.md" %}})
+[Go to previous section]({{% relref "/coding/csp-unit1f.md" %}})
+[Go to next section]({{% relref "/coding/csp-unit1h.md" %}})

@@ -29,5 +29,5 @@ Wit the same pattern, and a binary sequence of all ones, the resulting number wh
 ## Summary
 Converting to binary is the simple process of swapping bases, and realizing how the nth power factors into what place holders truly mean for when it comes time to conversion.
 
-[Go to previous section]({{% relref "/post/csp-unit1a.md" %}})
-[Go to next section]({{% relref "/post/csp-unit1c.md" %}})
+[Go to previous section]({{% relref "/coding/csp-unit1a.md" %}})
+[Go to next section]({{% relref "/coding/csp-unit1c.md" %}})

@@ -76,5 +76,5 @@ This algorithm is still in use in modern day compressions. For example, fax mach
 There are two types of compression algorithms to reduce file sizes, lossless and lossy.
 Lossless reconstructs files as they were before compression. Popular Lossless algorithms include RLE and Huffman encoding.
 
-[Go to previous section]({{% relref "/post/csp-unit1e.md" %}})
-[Go to next section]({{% relref "/post/csp-unit1g.md" %}})
+[Go to previous section]({{% relref "/coding/csp-unit1e.md" %}})
+[Go to next section]({{% relref "/coding/csp-unit1g.md" %}})

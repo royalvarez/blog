@@ -31,5 +31,5 @@ Roundoff errors only occur when we are computing floating numbers. let's take th
 ## Summary
 Computers store numbers as either an integer number, or a floating number. When numbers get too big, or infinitely long, we can have unexpected behavior in our computations.
 
-[Go to previous section]({{% relref "/post/csp-unit1b.md" %}})
-[Go to next section]({{% relref "/post/csp-unit1d.md" %}})
+[Go to previous section]({{% relref "/coding/csp-unit1b.md" %}})
+[Go to next section]({{% relref "/coding/csp-unit1d.md" %}})
