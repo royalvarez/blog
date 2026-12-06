@@ -32,5 +32,5 @@ For example, when we are reading a UTF-8 encoded file in a computer program, the
 ## Summary
 Text can be represented by computers through human cooporation. There are two components to the operation of storing characters in a computer, first the character set, and then the character encoding. A popular modern character set used today is unicode, and the character encoding we use to interpret unicode is with UTF-8.
 
-[Go to previous section]({{% relref "/coding/csp-unit1c.md" %}})
-[Go to next section]({{% relref "/coding/csp-unit1e.md" %}})
+[Go to previous section]({{% relref "/reviews/csp-unit1c.md" %}})
+[Go to next section]({{% relref "/reviews/csp-unit1e.md" %}})

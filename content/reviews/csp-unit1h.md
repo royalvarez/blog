@@ -71,4 +71,4 @@ Copyright protects authors creative work with the help of the fair use doctrine.
 Authors can open their work to the public by either ,way of licenses or putting the work into the public domain. Similarly, programmers can use open source licenses on their code bases.
 
 
-[Go to previous section]({{% relref "/coding/csp-unit1g.md" %}})
+[Go to previous section]({{% relref "/reviews/csp-unit1g.md" %}})
