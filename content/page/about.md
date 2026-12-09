@@ -4,9 +4,11 @@ description = 'A little about me'
 date = 2026-12-04T18:04:44-06:00
 author = "Roy Alvarez"
 tags = []
-Toc = true
-draft = true
+Toc = false
+draft = false
 +++
 
 ## About
-Come bback later...
+My name is Roy Alvarez. I enjoy coding, playing the Native American flute, and am always learning.
+
+>>[Github](https://github.com/royalvarez)

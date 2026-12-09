@@ -8,4 +8,4 @@ description = "How to contact me."
 ## Contact
 
 You can contact me through email: hello@royalvarez.dev.
-Alternatively, you can find me on Discord. My username is westernc3.
+Alternatively, you can find me on Discord. My username is greenfeather3.
