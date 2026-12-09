@@ -2,7 +2,7 @@
 title = '{{ replace .File.ContentBaseName "-" " " | title }}'
 date = {{ .Date }}
 author = "Roy Alvarez"
-tags = ["today I learned"]
+tags = []
 Toc = true
 draft = true
 +++
