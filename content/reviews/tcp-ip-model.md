@@ -1,7 +1,8 @@
 +++
-title = 'Computer Science Principles Unit 2 Review H'
+title = 'TCP/IP Model'
 date = 2026-11-28T17:53:49-06:00
 author = "Roy Alvarez"
+tags = ["khan academy", "computer science principles", "internet", "world wide web", "protocols", "model", "TCP", "IP"]
 draft = false
 +++
 
@@ -80,3 +81,5 @@ Alternatively, if the http request contains sensitive data:
 
 ## Summary
 The Internet Protocol Suite can be remembered by using the TCP/IP model, application layer, transport layer, network layer, and link layer. When we are using the internet protocol stack, it is important to know that only certain protocols are being used from each layer.
+
+<<[Go to previous section: System Scalability]({{% relref "/reviews/system-scalability.md" %}}) || [Go to next section: Open Protocol]({{% relref "/reviews/open-protocol.md" %}})>>

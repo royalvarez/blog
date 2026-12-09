@@ -1,7 +1,8 @@
 +++
-title = 'Computer Science Principles Unit 2 Review D'
+title = 'Redundent Routing'
 date = 2026-11-19T11:57:17-06:00
 author = "Roy  Alvarez"
+tags = ["khan academy", "computer science principles", "internet", "IP packets", "routing", "system design", "redundency"]
 draft = false
 +++
 
@@ -93,6 +94,4 @@ The Internet Protocol defines the packet structure, which allows the transmissio
 Packets are transferred through the internet by routers.  This ensures packets arrive to their target destination. With the help of the Internet Protocol and forwarding tables, the process is scalable.
 Routing Packets can rely on the fact that the internet is a fault tolerant system to successfully arrive to its intended destination.
 
-
-
-
+<<[Go to previous section: Internet Addresses]({{% relref "/reviews/internet-addresses.md" %}}) || [Go to next section: Transport Protocols]({{% relref "/reviews/transport-protocols.md" %}})>>

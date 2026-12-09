@@ -1,7 +1,8 @@
 +++
-title = 'Computer Science Principles Unit 2 Review F'
+title = 'Web Protocols'
 date = 2026-11-26T15:24:51-06:00
 author = "Roy Alvarez"
+tags = ["khan academy", "computer science principles", "internet", "world wide web", "protocols", "DNS", "HTTP"]
 draft = false
 +++
 
@@ -169,3 +170,5 @@ Alternative protocols that are atop of the TCP/IP include but is not limited to:
 The world wide web is a collection of resources built atop of the internet. We use web browsers to access the world wide web and retrieve the resources through URLS. This is only made possible as a result of the web browser application following protocols that are atop of the Internet Protocol.
 The domain name system maps IP addresses to human readable names that you and I use to navigate the world wide web everyday. The mapping process can be as simple as recieving the IP address of the domain name from the local caching database, an ISP's DNR service, or as complex as the ISP reaching out to name servers to find the mapping of an domain name to its IP address.
 Web browsers use a protocol layered atop of TCP/IP to exchange data over the web. The Hypertext transfer protocol is just one flavor and helps the browser fetch and download a resource, allowing the browser to render the page at the particular URL.
+
+<<[Go to previous section: Transport Protocols]({{% relref "/reviews/transport-protocols.md" %}}) || [Go to next section: System Scalability]({{% relref "/reviews/system-scalability.md" %}})>>

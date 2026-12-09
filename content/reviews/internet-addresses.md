@@ -1,8 +1,9 @@
 +++
-title = 'Computer Science Principles Unit 2 Review C'
+title = 'Internet Addresses'
 date = 2026-11-16T20:02:43-06:00
 draft = false
 author = "Roy Alvarez"
+tags = ["khan academy", "computer science principles", "internet", "internet addresses", "IP", "internet protocol", "IP structure"]
 +++
 
 ## Overview
@@ -155,3 +156,5 @@ This means that there are 2 raised to the 2nd power or 4 subnets in the network,
 ## Summary
 The internet protocol is an addressing scheme that makes sending and recieving data efficient. It labels a unique address to networks and devices connected to the network. There are 2 main versions in use today, IPv4 and IPv6. Each address has a static or dynamic property, and a public and private property.
 Additionally, IP addresses use a hierarchy to assign more context to the octets, which then improves routing. Depending on the network, octets can represent subnetworks for even more specificity in the network.
+
+<<[Go to previous section: Network Connections]({{% relref "/reviews/network-connections.md" %}}) || [Go to next section: Redundent Routing]({{% relref "/reviews/redundent-routing.md" %}})>>

@@ -24,7 +24,7 @@ An integer type is any number without a fraction (or without a decimal point). A
 
 #### Overflow
 An overflow is a common error in programming. It even has its own website named after it, [StackOverflow](https://stackoverflow.com/questions). An overflow is simply something exceeding the max boundary. For example, say a computer can only store 2 bits (the largest possible number is 3). We then store the number 4. Depending on the programming language, we will receive an overflow error, a strict enforced boundary whereby any number greater than 3 gets set to three, or wrap to zero.
-Overflows are just one of those bugs where if you are not careful, [a rocket may just explode](https://en.wikipedia.org/wiki/Ariane_flight_V88).
+Overflows are just one of those bugs where if you are not careful, [a rocket may just explode](https://en.wikipedia.org/wiki/Ariane-flight-V88).
 
 #### Roundoff
 Roundoff errors only occur when we are computing floating numbers. let's take the famous repeating sequence of pi. Computers cannot store an infinite sequence in memory, so the number is rounded to the nearest  floating number. Even what we think of as easy to manage numbers like the decimal 0.4 can be difficult for the computer to store accurately. For example, the computation of 0.4 * 3 gets stored as 1.2000000000000002.
@@ -32,5 +32,5 @@ Roundoff errors only occur when we are computing floating numbers. let's take th
 ## Summary
 Computers store numbers as either an integer number, or a floating number. When numbers get too big, or infinitely long, we can have unexpected behavior in our computations.
 
-<<[Go to previous section: Binary Numbers]({{% relref "/reviews/binary_numbers.md" %}}) ||
-[Go to next section: Text to Binary]({{% relref "/reviews/text_to_binary.md" %}})>>
+<<[Go to previous section: Binary Numbers]({{% relref "/reviews/binary-numbers.md" %}}) ||
+[Go to next section: Text to Binary]({{% relref "/reviews/text-to-binary.md" %}})>>

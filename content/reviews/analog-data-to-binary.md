@@ -39,5 +39,5 @@ The three steps to convert continuous data into a finite sequence are: sampling,
 ## Special Message
 Happpy Halloween y'all. Trick or read! I am going to celebrate this Halloween year in my bath robe, sitting  in front of my computer...
 
-<<[Go to previous section: Text to Binary]({{% relref "/reviews/text_to_binary.md" %}}) ||
-[Go to next section: Lossless Compression]({{% relref "/reviews/lossless_compression.md" %}})>>
+<<[Go to previous section: Text to Binary]({{% relref "/reviews/text-to-binary.md" %}}) ||
+[Go to next section: Lossless Compression]({{% relref "/reviews/lossless-compression.md" %}})>>

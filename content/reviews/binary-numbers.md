@@ -30,5 +30,5 @@ Wit the same pattern, and a binary sequence of all ones, the resulting number wh
 ## Summary
 Converting to binary is the simple process of swapping bases, and realizing how the nth power factors into what place holders truly mean for when it comes time to conversion.
 
-<<[Go to previous section: Bits and Bytes]({{% relref "/reviews/bits_and_bytes.md" %}}) ||
-[Go to next section: Numeric Storing Limitations]({{% relref "/reviews/numeric_storing_limitations.md" %}})>>
+<<[Go to previous section: Bits and Bytes]({{% relref "/reviews/bits-and-bytes.md" %}}) ||
+[Go to next section: Numeric Storing Limitations]({{% relref "/reviews/numeric-storing-limitations.md" %}})>>

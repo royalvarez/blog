@@ -1,7 +1,8 @@
 +++
-title = 'Computer Science Principles Unit 2 Review I'
+title = 'Open Protocol'
 date = 2026-11-29T13:16:07-06:00
 author = "Roy Alvarez"
+tags = ["khan academy", "computer science principles", "internet", "world wide web", "protocols", "open source"]
 draft = false
 +++
 
@@ -40,3 +41,5 @@ In any case, these overseers mirror that of  their user needs - applications. Th
 
 ## Summary
 An Open protocol is a protocol with standardization and has no ownership. This is what empowers the internet to be so flexible for those who use it. Anyone can learn about an open standardized protocol by reading its public specifications.
+
+<<[;Go to previous section: TCP/IP Model]({{% relref "/reviews/tcp-ip-model.md" %}})

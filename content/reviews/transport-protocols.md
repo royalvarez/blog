@@ -1,7 +1,8 @@
 +++
-title = 'Computer Science Principles Unit 2 Review E'
+title = 'Transport Protocols'
 date = 2026-11-23T14:20:17-06:00
 author = "Roy Alvarez"
+tags = ["khan academy", "computer science principles", "internet", "protocols", "transport", "TCP", "UDP", "IP packets"]
 draft = false
 +++
 
@@ -191,3 +192,5 @@ Whatever is the reason on why a packet is considered lost, the result is that th
 A transport protocol is layered atop of the IP, and it solves errors that can occur with packets.  There are 2 primary transport protocols: UDP and TCP.
 The UDP is fast but solves fewer errors that are common with IP Packets. The structure of an IP Packet using UDP contains a UDP segment. Inside the UDP segment, there is a checksum which is used to check for corrupted data.
 Finally, TCP is the most common transport protocol used atop of the IP. Thanks to its three way handshake strategy, connections are reliable in transferring data. The fact that the TCP segment header is more extensive, it is able to do more things, like solving packet loss and out of order packets.
+
+<<[Go to previous section: Redundent Routing]({{% relref "/reviews/redundent-routing.md" %}}) || [Go to next section: Web Protocols]({{% relref "/reviews/web-protocols.md" %}})>>

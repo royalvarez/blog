@@ -71,4 +71,4 @@ Like creative commons, open source has its own licenses for the reusability of c
 Copyright protects authors creative work with the help of the fair use doctrine. Another way is with the digital rights managment which gave rise to the DMCA.
 Authors can open their work to the public by either ,way of licenses or putting the work into the public domain. Similarly, programmers can use open source licenses on their code bases.
 
-<<[Go to previous section: Lossy Compression]({{% relref "/reviews/lossy_compression.md" %}})
+<<[Go to previous section: Lossy Compression]({{% relref "/reviews/lossy-compression.md" %}})

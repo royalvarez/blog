@@ -1,7 +1,8 @@
 +++
-title = 'Computer Science Principles Unit 2 Review G'
+title = 'System Scalability'
 date = 2026-11-27T18:09:06-06:00
 author = "Roy Alvarez"
+tags = ["khan academy", "computer science principles", "internet", "world wide web", "system design", "testing"]
 draft = false
 +++
 
@@ -47,3 +48,5 @@ When designing a system, it is important to understand the reach. Is it local, g
 
 ## Summary
 A scalable design allows for a flexible system that can handle lots of data without any major hits to performance. The internet is a scalable system, and web services atop of the internet are also scalable. Systems that are scalable still have a capacity limit though, it is just much larger than what everyday traffic brings.
+
+<<[Go to previous section: Web Protocols]({{% relref "/reviews/web-protocols.md" %}}) || [Go to next section: TCP/IP Model]({{% relref "/reviews/tcp-ip-model.md" %}})>>
