@@ -7,7 +7,7 @@ Toc = true
 draft = false
 +++
 
-## ;Two Commands, One Blog
+## Two Commands, One Blog
 Developing this blog has been quite the experience.
 
 I have moved things around at least three times, and rename files just as often. The latest change in fact was updating all the public files which used snake case. That also required me to update the very sensitive page-linking.
