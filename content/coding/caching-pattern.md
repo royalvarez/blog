@@ -3,8 +3,8 @@ title = 'Caching Pattern'
 date = 2026-12-17T03:56:58-06:00
 author = "Roy Alvarez"
 tags = ["go", "caching", "api", "performance", "system design"]
-Toc = false
-draft = true
+Toc = true
+draft = false
 +++
 
 ## What is Caching
