@@ -1,7 +1,7 @@
 +++
 title = 'Network Connections'
 date = 2026-11-13T21:05:35-06:00
-author = "Roy Alvarez"
+author = "\nRoy Alvarez"
 tags = ["khan academy", "computer science principles", "networks", "connections", "internet", "bit rate", "latency"]
 draft = false
 +++

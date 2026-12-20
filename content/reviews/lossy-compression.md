@@ -1,7 +1,7 @@
 +++
 title = 'Lossy Compression'
 date = 2026-11-03T11:24:00-05:00
-author = "Roy Alvarez"
+author = "\nRoy Alvarez"
 tags = ["khan academy", "computer science principles", "lossy", "data", "compression"]
 draft = false
 +++

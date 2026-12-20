@@ -1,7 +1,7 @@
 +++
 title = 'Digital Copyright'
 date = 2026-11-03T23:04:23-05:00
-author = "Roy Alvarez"
+author = "\nRoy Alvarez"
 tags = ["khan academy", "computer science principles", "copyright", "licenses", "drm"]
 draft = false
 +++

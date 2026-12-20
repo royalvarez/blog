@@ -1,7 +1,7 @@
 +++
 title = 'Bits and Bytes'
 date = 2026-10-27T12:36:58-05:00
-author = "Roy Alvarez"
+author = "\nRoy Alvarez"
 tags = ["khan academy", "computer science principles", "bits", "bytes"]
 draft = false
 +++

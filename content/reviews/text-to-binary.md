@@ -1,7 +1,7 @@
 +++
 title = 'Text To Binary'
 date = 2026-10-30T12:47:05-05:00
-author = "Roy Alvarez"
+author = "\nRoy Alvarez"
 tags = ["khan academy", "computer science principles", "unicode", "ascii"]
 draft = false
 +++

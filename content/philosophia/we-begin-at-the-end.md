@@ -1,7 +1,7 @@
 +++
 title = 'We Begin at the End'
 date = 2026-12-12T05:43:41-06:00
-author = "Roy Alvarez"
+author = "\nRoy Alvarez"
 tags = ["essays",  "death", "belief"]
 Toc = true
 draft = false

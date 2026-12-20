@@ -1,7 +1,7 @@
 +++
 title = 'System Scalability'
 date = 2026-11-27T18:09:06-06:00
-author = "Roy Alvarez"
+author = "\nRoy Alvarez"
 tags = ["khan academy", "computer science principles", "internet", "world wide web", "system design", "testing"]
 draft = false
 +++

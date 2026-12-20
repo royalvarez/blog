@@ -1,7 +1,7 @@
 +++
 title = 'TCP/IP Model'
 date = 2026-11-28T17:53:49-06:00
-author = "Roy Alvarez"
+author = "\nRoy Alvarez"
 tags = ["khan academy", "computer science principles", "internet", "world wide web", "protocols", "model", "TCP", "IP"]
 draft = false
 +++

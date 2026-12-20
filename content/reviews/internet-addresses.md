@@ -2,7 +2,7 @@
 title = 'Internet Addresses'
 date = 2026-11-16T20:02:43-06:00
 draft = false
-author = "Roy Alvarez"
+author = "\nRoy Alvarez"
 tags = ["khan academy", "computer science principles", "internet", "internet addresses", "IP", "internet protocol", "IP structure"]
 +++
 

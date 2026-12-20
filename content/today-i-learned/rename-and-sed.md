@@ -1,7 +1,7 @@
 +++
 title = 'Rename and Sed'
 date = 2026-12-10T10:18:26-06:00
-author = "Roy Alvarez"
+author = "\nRoy Alvarez"
 tags = ["linux", "cli", "productivity", "shortcuts"]
 Toc = true
 draft = false

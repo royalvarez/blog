@@ -11,4 +11,5 @@ draft = false
 ## About
 My name is Roy Alvarez. I enjoy coding, playing the Native American flute, and am always learning.
 
->>[Github](https://github.com/royalvarez)
+SOCIAL LINKS:
+- [Github](https://github.com/royalvarez)

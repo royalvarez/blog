@@ -1,7 +1,7 @@
 +++
 title = 'Linux Teck'
 date = 2026-12-06T12:19:36-06:00
-author = "Roy Alvarez"
+author = "\nRoy Alvarez"
 tags = ["linux", "productivity", "shortcuts"]
 Toc = true
 draft = false

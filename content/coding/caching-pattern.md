@@ -1,7 +1,7 @@
 +++
 title = 'Caching Pattern'
 date = 2026-12-17T03:56:58-06:00
-author = "Roy Alvarez"
+author = "\nRoy Alvarez"
 tags = ["go", "caching", "api", "performance", "system design"]
 Toc = true
 draft = false

@@ -1,7 +1,7 @@
 +++
 title = 'Analog Data to Binary'
 date = 2026-10-31T01:00:09-05:00
-author = "Roy Alvarez"
+author = "\nRoy Alvarez"
 tags = ["khan academy", "computer science principles", "analog", "data", "binary"]
 draft = false
 +++

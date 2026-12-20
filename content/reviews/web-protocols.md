@@ -1,7 +1,7 @@
 +++
 title = 'Web Protocols'
 date = 2026-11-26T15:24:51-06:00
-author = "Roy Alvarez"
+author = "\nRoy Alvarez"
 tags = ["khan academy", "computer science principles", "internet", "world wide web", "protocols", "DNS", "HTTP"]
 draft = false
 +++

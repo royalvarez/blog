@@ -1,7 +1,7 @@
 +++
 title = 'Numeric Storing Limitations'
 date = 2026-10-30T11:28:01-05:00
-author = "Roy Alvarez"
+author = "\nRoy Alvarez"
 tags = ["khan academy", "computer science principles", "binary numbers", "bugs"]
 draft = false
 +++

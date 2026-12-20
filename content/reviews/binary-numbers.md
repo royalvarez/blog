@@ -1,7 +1,7 @@
 +++
 title = 'Binary Numbers'
 date = 2026-10-29T10:48:55-05:00
-author = "Roy Alvarez"
+author = "\nRoy Alvarez"
 tags = ["khan academy", "computer science principles", "binary numbers"]
 draft = false
 +++
